@@ -1,0 +1,6 @@
+model\Usuario.class
+service\UsuarioService.class
+com\mycompany\usuarios_crud\ConexionMySQL.class
+com\usuarios_crud\config\ConexionBD.class
+dao\UsuarioDAO.class
+com\mycompany\usuarios_crud\Main.class
